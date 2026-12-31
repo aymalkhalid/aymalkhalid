@@ -1,6 +1,6 @@
 <a href="https://www.aigensols.com/work/voice-ai-booking">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/banner-phone.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/aymalkhalid/aymalkhalid/main/assets/banner-phone.svg">
     <img src="assets/banner.svg" width="100%" alt="Aymal Khalid Khan, freelance AI engineer. Animation: a customer calls, the AI agent answers, the visit is booked and the CRM is updated.">
   </picture>
 </a>
@@ -17,7 +17,7 @@ I'm a software engineer specializing in AI agents, voice agents and chatbots. Th
 
 ## What I build
 
-| | |
+| Service | What it does |
 | --- | --- |
 | **AI voice agents** | Receptionists and appointment setters that handle inbound and outbound calls, transfers and transcripts |
 | **AI chatbots** | Assistants for WhatsApp, Instagram, Messenger, web chat, SMS and Slack |
