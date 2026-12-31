@@ -1,77 +1,53 @@
-<h1 align="center">Aymal Khalid Khan</h1>
+<a href="https://www.aigensols.com/work/voice-ai-booking">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/aymalkhalid/aymalkhalid/main/assets/banner-phone.svg">
+    <img src="assets/banner.svg" width="100%" alt="Aymal Khalid Khan, freelance AI engineer. Animation: a customer calls, the AI agent answers, the visit is booked and the CRM is updated.">
+  </picture>
+</a>
 
-<h3 align="center">Software Engineer</h3>
+# I'm Aymal Khan, a freelance AI engineer
 
-<p align="center">
-  AI Automation, Voice &amp; Messaging Agents
-</p>
+I'm a software engineer specializing in AI agents, voice agents and chatbots. Through my company, [AigenSols](https://www.aigensols.com), I build systems that answer inquiries, qualify leads, book appointments and update your CRM for businesses in the US, Canada and Europe.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aymal-khalid-khan-52537a154/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Aymal Khalid Khan on LinkedIn">
-  </a>
-  <a href="https://github.com/aymalkhalid">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Aymal Khalid Khan's GitHub projects">
-  </a>
-  <a href="https://www.youtube.com/channel/UCRRbhHthzEvhqVAhjdqq-qw">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Visit Tech N Code Report with Aymal on YouTube">
-  </a>
-  <a href="mailto:send2aymal@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0B7285?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Aymal Khalid Khan">
-  </a>
-</p>
+<a href="https://www.aigensols.com/project-brief"><img src="assets/share-your-project.svg" height="48" alt="Share your project"></a>
 
-## About Me
+[See a voice agent I built](https://www.aigensols.com/work/voice-ai-booking) or [read client reviews](https://www.aigensols.com/work).
 
-I’m Aymal Khalid Khan, an independent software engineer. I build AI voice and messaging agents that answer inquiries, qualify leads, book appointments, and update your CRM. I also connect your tools and automate repetitive admin work.
+**Upwork Expert-Vetted, 100% Job Success, 100+ projects.** I've worked in healthcare, aviation, real estate, recruitment, e-commerce, hospitality, financial services and customer support.
 
-I use business rules for fixed decisions, AI to understand open-ended requests, and human review when your team needs to approve an action.
+## What I build
 
-[About me and my work at AigenSols](https://www.aigensols.com/about)
-
-I am an **Upwork Expert-Vetted Software Engineer** and have worked across **100+ freelance projects** in healthcare, aviation, real estate, recruitment, e-commerce, hospitality, financial services, and customer support.
-
-## What I Build
-
-| Area | Systems and capabilities |
+| Service | What it does |
 | --- | --- |
-| **Voice AI** | AI receptionists, appointment setters, lead qualification, inbound and outbound calling, IVR, transfer, recording, and transcription |
-| **Conversational AI** | Assistants for WhatsApp, Instagram DMs, Facebook Messenger, web chat, SMS, Slack, and Telegram |
-| **AI Agents** | Tool-using agents connected to calendars, CRMs, databases, and APIs, with human handoff where needed |
-| **Generative AI & RAG** | Drafting, summarization, knowledge retrieval, and answers grounded in approved sources |
-| **Workflow Automation** | Rule-based routing, validation, CRM updates, and follow-up |
+| **AI voice agents** | Receptionists and appointment setters that handle inbound and outbound calls, transfers and transcripts |
+| **AI chatbots** | Assistants for WhatsApp, Instagram, Messenger, web chat, SMS and Slack |
+| **AI agents** | Agents that use your calendar, CRM, databases and APIs, and hand over to a person when needed |
+| **Knowledge assistants** | Answers grounded in your own approved documents (RAG) |
+| **Workflow automation** | Lead routing, follow-ups and CRM updates with n8n, Make, Zapier or custom Python |
 
-> I build AI to support people and strengthen teams, with clear human handoff when judgment or personal attention is required.
+I use business rules for fixed decisions, AI for open-ended requests, and human review when your team needs to approve an action.
 
-## Featured Open-Source Work
+## Try my open-source voice agent
 
-### [OpenAI Realtime + Twilio Voice Agent Starter](https://github.com/aymalkhalid/Starter-Agent-InBound-OutBound-Twilio-Speech-Assistant-OpenAi-Realtime-Api-Python)
+[**OpenAI Realtime + Twilio voice agent starter**](https://github.com/aymalkhalid/Starter-Agent-InBound-OutBound-Twilio-Speech-Assistant-OpenAi-Realtime-Api-Python) is a Python and FastAPI starter for AI phone agents that make and take calls. It includes optional booking, call records, campaigns, transfer, recording and transcription.
 
-A production-focused Python and FastAPI starter for inbound and outbound AI phone agents. It connects Twilio Media Streams with the OpenAI Realtime API and includes optional booking, call records, campaigns, transfer, recording, and transcription.
+[See the architecture](https://github.com/aymalkhalid/Starter-Agent-InBound-OutBound-Twilio-Speech-Assistant-OpenAi-Realtime-Api-Python/blob/main/docs/MASTER_DIAGRAM.md) or [follow the setup guide](https://github.com/aymalkhalid/Starter-Agent-InBound-OutBound-Twilio-Speech-Assistant-OpenAi-Realtime-Api-Python/blob/main/docs/ONBOARDING.md).
 
-**Explore:** [Source code](https://github.com/aymalkhalid/Starter-Agent-InBound-OutBound-Twilio-Speech-Assistant-OpenAi-Realtime-Api-Python) &bull; [Architecture](https://github.com/aymalkhalid/Starter-Agent-InBound-OutBound-Twilio-Speech-Assistant-OpenAi-Realtime-Api-Python/blob/main/docs/MASTER_DIAGRAM.md) &bull; [Setup guide](https://github.com/aymalkhalid/Starter-Agent-InBound-OutBound-Twilio-Speech-Assistant-OpenAi-Realtime-Api-Python/blob/main/docs/ONBOARDING.md)
+## Learn AI on a chalkboard
 
-## Technical Stack
+On [Tech N Code Report with Aymal](https://www.youtube.com/@TechNCodeReportWithAymal), I explain AI news, AI agents and n8n automations with simple chalkboard drawings.
 
-**AI and agents:** `OpenAI` &bull; `Gemini / Vertex AI` &bull; `AWS Bedrock` &bull; `Dialogflow CX / ES` &bull; `Rasa` &bull; `LangChain / LangGraph`
+<details>
+<summary><b>Tools I work with</b></summary>
+<br>
 
-**Backend and realtime:** `Python` &bull; `FastAPI` &bull; `Flask` &bull; `REST APIs` &bull; `WebSockets` &bull; `Twilio`
+- **AI and agents:** OpenAI, Gemini, Vertex AI, AWS Bedrock, Dialogflow CX and ES, Rasa, LangChain, LangGraph
+- **Backend and realtime:** Python, FastAPI, Flask, REST APIs, WebSockets, Twilio
+- **Data and retrieval:** PostgreSQL, Supabase, pgvector, Pinecone, Qdrant, MongoDB
+- **Cloud and automation:** Google Cloud, AWS, Docker, Cloud Run, n8n, Make, Zapier
 
-**Data and retrieval:** `PostgreSQL` &bull; `Supabase` &bull; `pgvector` &bull; `Pinecone / Qdrant` &bull; `MongoDB`
+</details>
 
-**Cloud and automation:** `Google Cloud` &bull; `AWS` &bull; `Docker` &bull; `Cloud Run` &bull; `n8n` &bull; `Make / Zapier`
+## Work with me
 
-## Public Work & Technical Content
-
-| Open Source | Technical Content |
-| --- | --- |
-| [**GitHub Repositories**](https://github.com/aymalkhalid?tab=repositories)<br>Explore my public AI, automation, Python, and conversational-system projects. | [**Tech N Code Report with Aymal**](https://www.youtube.com/channel/UCRRbhHthzEvhqVAhjdqq-qw)<br>Practical tutorials about AI agents, n8n integrations, APIs, Voice AI, and automation. |
-
-## Let's Connect
-
-I am available for selected AI development, technical consulting, integration, and automation projects. Clients work directly with me from technical planning through implementation.
-
-- [Connect with me on LinkedIn](https://www.linkedin.com/in/aymal-khalid-khan-52537a154/)
-- [Explore my public repositories](https://github.com/aymalkhalid?tab=repositories)
-- [Visit my YouTube channel](https://www.youtube.com/channel/UCRRbhHthzEvhqVAhjdqq-qw)
-- [Email me](mailto:send2aymal@gmail.com)
+You work directly with me, from the first conversation to delivery. [Share your project](https://www.aigensols.com/project-brief), message me on [LinkedIn](https://www.linkedin.com/in/aymal-khalid-khan-52537a154/), hire me on [Upwork](https://www.upwork.com/freelancers/~01cfbef93ef054b570) or email [aymal@aigensols.com](mailto:aymal@aigensols.com).
